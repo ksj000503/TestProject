@@ -1,0 +1,25 @@
+[19360:16288:0517/152703.681:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[19360:13500:0517/152703.730:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[19360:16288:0517/152703.743:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[11140:21488:0517/152709.628:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-DE38C1DCD48E2129D6B3C8ACA296D324 will be ignored
+[19360:25088:0517/152710.458:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[19360:16288:0517/152710.483:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[19360:16288:0517/152710.484:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[19360:16288:0517/152710.484:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[19360:16288:0517/152710.484:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[19360:25088:0517/152710.509:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[23880:2720:0517/152712.579:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[23880:2720:0517/152712.757:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[23880:11944:0517/152712.765:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[23880:11944:0517/152712.766:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[23880:11944:0517/152712.766:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[31264:30432:0517/152712.786:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[31264:30432:0517/152712.790:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[31264:30432:0517/152712.790:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[31264:30432:0517/152712.790:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[23880:11944:0517/152712.791:WARNING:stun_port.cc(442)] Port[4e56800:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[23880:11944:0517/152712.791:WARNING:stun_port.cc(442)] Port[4e57000:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[23880:11944:0517/152712.791:WARNING:stun_port.cc(442)] Port[4e57800:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[16100:13572:0517/152917.519:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[16100:13572:0517/152917.519:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[19360:16288:0517/160644.945:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
